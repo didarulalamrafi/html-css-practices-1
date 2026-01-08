@@ -1,0 +1,192 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+/* commne class */
+.container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 130px auto;
+}
+.banner{
+    height: 100vh;
+    /* width: 100%; */
+    background-image: url(./images/banner/banner1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.info{
+    position: absolute;
+    top: 216px;
+    right: 230px;
+}
+.info h1{
+    font-size: 65px;
+    font-weight: bold;
+    max-width: 525px;
+    text-align: end;
+    margin-bottom: 24px;
+}
+.info p{
+    font-size: 16px;
+    max-width: 494px;
+    color: #444343;
+    margin-bottom: 32px;
+    text-align: end;
+}
+.info .btn{
+    padding: 20px 26px;
+    background-color: #F15B22;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    margin-left: 350px;
+}
+
+.failures .image{ 
+    background-image: url(./images/person.png);
+    background-position: -20px;
+    width: 527px;
+    height: 527px;
+    border-radius: 50%;
+    background-color: #F15B2220;
+}
+.photo{
+   
+    /* background-size: cover; */
+}
+.failures{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 87px;
+    padding-top: 130px;
+}
+.failures .failures-info{
+    width: 827px;
+}
+.failures .failures-info h2{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+.failures .failures-info p{
+    width: 827px;
+    color: #444343;
+    line-height: 28px;
+    font-size: 16px;
+}
+.check-list {
+  
+}
+.check-list li {
+    list-style: none;
+    font-size: 16px;
+    color: #333;
+    content: "✓";
+}
+.check-list li::before {
+  content: "✔";
+  color: #00c853;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.section-title h2{
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.plan-card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    gap: 40px;
+}
+.plan-card .card h3{
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.mindset{
+    position: relative;
+    height: 300px;
+    background: url(./images/gradient1.png), url(./images/watch.png);
+}
+.mind-info{
+    position: absolute;
+    top: 59px;
+    left: 64px;
+}
+.mind-info h2{
+    width: 459px;
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 24px;
+}
+.btn{
+    background-color: white;
+    color: #F15B22;
+    padding: 20px 36px;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 6px;
+}
+
+#footer{
+    background-color: black;
+    color: white;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 110px 260px 150px; 
+    gap: 331px;
+}
+.contract {
+    /* width: 485px; */
+}
+.contract h2{
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+.contract p{
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 24px;
+}
+.subscribe{
+    width: 325px;
+}
+.Subscribe h3{
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 31px
+}
+.Subscribe input{
+    width: 325px;
+    height: 64px;
+    border-radius: 8px;
+    border: 1px solid white;
+    background: none;
+    padding: 10px 20px;
+}
